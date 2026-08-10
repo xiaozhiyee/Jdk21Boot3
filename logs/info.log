@@ -1,0 +1,245 @@
+2026-06-30 14:14:31.424 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:14:31.427 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:14:31.443 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:14:32.117 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:14:32.125 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:14:32.125 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:14:32.167 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:14:32.167 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1373 ms
+2026-06-30 14:14:32.907 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:14:32.907 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:14:32.918 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:14:34.318 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:14:34.336 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:14:34.336 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [clickHouse] success
+2026-06-30 14:14:34.336 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [mysql] success
+2026-06-30 14:14:34.336 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource initial loaded [2] datasource,primary datasource named [mysql]
+2026-06-30 14:14:35.107 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:14:35.168 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:14:35.669 [RMI TCP Connection(3)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:14:35.669 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:14:35.674 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:14:35.678 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 9 ms
+2026-06-30 14:14:35.789 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#2df24f19:0/SimpleConnection@270c3ed [delegate=amqp://admin@212.129.223.160:5672/, localPort=58153]
+2026-06-30 14:14:53.947 [tomcat-handler-24] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 119 ms
+2026-06-30 14:15:06.271 [tomcat-handler-25] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:15:06.374 [tomcat-handler-25] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"exceptionMsg":"Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]\nSee https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.","methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:15:06.152569600","requestUrl":"/sync/send","status":"FAIL"} 
+
+2026-06-30 14:51:35.567 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource start closing ....
+2026-06-30 14:51:35.569 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:51:35.569 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:51:35.569 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:51:35.570 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:51:35.570 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource all closed success,bye
+2026-06-30 14:51:35.601 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:51:37.924 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:51:37.925 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:51:37.937 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:51:38.478 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:51:38.489 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:51:38.489 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:51:38.529 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:51:38.529 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1138 ms
+2026-06-30 14:51:39.177 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:51:39.177 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:51:39.187 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:51:40.140 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:51:40.152 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:51:40.152 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [clickHouse] success
+2026-06-30 14:51:40.153 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [mysql] success
+2026-06-30 14:51:40.153 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource initial loaded [2] datasource,primary datasource named [mysql]
+2026-06-30 14:51:40.865 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:51:40.924 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:51:41.397 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:51:41.397 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:51:41.398 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:51:41.398 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:51:41.477 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#578781f7:0/SimpleConnection@523cfc51 [delegate=amqp://admin@212.129.223.160:5672/, localPort=61789]
+2026-06-30 14:52:05.538 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:52:05.597 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：59ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988928340000, offsetMsgId=D481DFA000002A9F00000000000015E2, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=3]"
+2026-06-30 14:52:05.609 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":59,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:52:05.477983200","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988928340000, offsetMsgId=D481DFA000002A9F00000000000015E2, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=3]\"","status":"SUCCESS"} 
+
+2026-06-30 14:55:41.474 [tomcat-handler-2] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:55:41.490 [tomcat-handler-2] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：15ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988C73A30001, offsetMsgId=D481DFA000002A9F0000000000001770, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=3], queueOffset=6]"
+2026-06-30 14:55:41.491 [tomcat-handler-2] INFO  api-log - 【接口日志全量】{"elapsedTime":15,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:55:41.474230500","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988C73A30001, offsetMsgId=D481DFA000002A9F0000000000001770, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=3], queueOffset=6]\"","status":"SUCCESS"} 
+
+2026-06-30 14:56:15.286 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource start closing ....
+2026-06-30 14:56:15.287 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:56:15.287 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:56:15.287 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:56:15.290 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:56:15.290 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource all closed success,bye
+2026-06-30 14:56:15.325 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:56:19.134 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:56:19.136 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:56:19.149 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:56:19.704 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:56:19.711 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:56:19.711 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:56:19.745 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:56:19.746 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1142 ms
+2026-06-30 14:56:20.341 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag-*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:56:20.342 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:56:20.352 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:56:21.354 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:56:21.367 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:56:21.367 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [clickHouse] success
+2026-06-30 14:56:21.367 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [mysql] success
+2026-06-30 14:56:21.367 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource initial loaded [2] datasource,primary datasource named [mysql]
+2026-06-30 14:56:22.101 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:56:22.159 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:56:22.645 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:56:22.645 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:56:22.646 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:56:22.647 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:56:22.742 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#68a7f77a:0/SimpleConnection@1065efee [delegate=amqp://admin@212.129.223.160:5672/, localPort=62412]
+2026-06-30 14:56:31.488 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:56:31.540 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：52ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDC5DC36BAF30C988D37170000, offsetMsgId=D481DFA000002A9F00000000000018FE, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=1]"
+2026-06-30 14:56:31.551 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":52,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:56:31.427081700","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDC5DC36BAF30C988D37170000, offsetMsgId=D481DFA000002A9F00000000000018FE, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=1]\"","status":"SUCCESS"} 
+
+2026-06-30 14:57:22.514 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource start closing ....
+2026-06-30 14:57:22.516 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:57:22.516 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:57:22.517 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:57:22.519 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:57:22.519 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource all closed success,bye
+2026-06-30 14:57:22.552 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag-*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:57:25.973 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:57:25.974 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:57:25.986 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:57:26.540 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:57:26.547 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:57:26.547 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:57:26.583 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:57:26.584 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1142 ms
+2026-06-30 14:57:27.183 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag1', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:57:27.184 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:57:27.194 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:57:28.209 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:57:28.221 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:57:28.221 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [clickHouse] success
+2026-06-30 14:57:28.221 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [mysql] success
+2026-06-30 14:57:28.221 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource initial loaded [2] datasource,primary datasource named [mysql]
+2026-06-30 14:57:28.944 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:57:29.003 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:57:29.435 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:57:29.435 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:57:29.436 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:57:29.438 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:57:29.513 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#4960b819:0/SimpleConnection@5a8a183c [delegate=amqp://admin@212.129.223.160:5672/, localPort=62537]
+2026-06-30 14:58:04.233 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:58:04.331 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：97ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD32E036BAF30C988EA16E0000, offsetMsgId=D481DFA000002A9F0000000000001A8D, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=4]"
+2026-06-30 14:58:04.343 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":97,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:58:04.167629200","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD32E036BAF30C988EA16E0000, offsetMsgId=D481DFA000002A9F0000000000001A8D, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=4]\"","status":"SUCCESS"} 
+
+2026-06-30 14:58:43.424 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource start closing ....
+2026-06-30 14:58:43.425 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:58:43.425 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:58:43.425 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:58:43.427 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:58:43.427 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource all closed success,bye
+2026-06-30 14:58:43.463 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag1', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:58:46.791 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:58:46.793 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:58:46.805 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:58:47.365 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:58:47.372 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:58:47.372 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:58:47.413 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:58:47.413 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1143 ms
+2026-06-30 14:58:48.034 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:58:48.035 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:58:48.045 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:58:49.094 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:58:49.106 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:58:49.107 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [clickHouse] success
+2026-06-30 14:58:49.107 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [mysql] success
+2026-06-30 14:58:49.107 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource initial loaded [2] datasource,primary datasource named [mysql]
+2026-06-30 14:58:49.823 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:58:49.882 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:58:50.279 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:58:50.279 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:58:50.280 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:58:50.280 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:58:50.337 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#2480acc3:0/SimpleConnection@1c02a640 [delegate=amqp://admin@212.129.223.160:5672/, localPort=62655]
+2026-06-30 16:30:05.230 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 16:30:05.282 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：50ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDCC1436BAF30C98E2DFC30000, offsetMsgId=D481DFA000002A9F0000000000001C1B, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=5]"
+2026-06-30 16:30:05.300 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":50,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 16:30:05.133316900","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDCC1436BAF30C98E2DFC30000, offsetMsgId=D481DFA000002A9F0000000000001C1B, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=5]\"","status":"SUCCESS"} 
+
+2026-06-30 16:34:15.008 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource start closing ....
+2026-06-30 16:34:15.009 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 16:34:15.010 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 16:34:15.010 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 16:34:15.010 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 16:34:15.010 [SpringApplicationShutdownHook] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource all closed success,bye
+2026-06-30 16:34:15.040 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 16:34:18.525 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 16:34:18.526 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 16:34:18.539 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 16:34:19.078 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 16:34:19.085 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 16:34:19.085 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 16:34:19.127 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 16:34:19.127 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1132 ms
+2026-06-30 16:34:19.700 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag1||demo-tag2', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 16:34:19.701 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 16:34:19.710 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 16:34:20.683 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 16:34:20.695 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 16:34:20.695 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [clickHouse] success
+2026-06-30 16:34:20.696 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource - add a datasource named [mysql] success
+2026-06-30 16:34:20.696 [main] INFO  c.b.dynamic.datasource.DynamicRoutingDataSource - dynamic-datasource initial loaded [2] datasource,primary datasource named [mysql]
+2026-06-30 16:34:21.403 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 16:34:21.462 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 16:34:21.996 [RMI TCP Connection(3)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 16:34:21.997 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 16:34:21.998 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 16:34:21.998 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 16:34:22.069 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#247415be:0/SimpleConnection@63ac25de [delegate=amqp://admin@212.129.223.160:5672/, localPort=56718]
+2026-06-30 16:34:32.252 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 16:34:32.289 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：36ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98E6F2CC0000, offsetMsgId=D481DFA000002A9F0000000000001DA9, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=2]"
+2026-06-30 16:34:32.301 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":36,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 16:34:32.187237900","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98E6F2CC0000, offsetMsgId=D481DFA000002A9F0000000000001DA9, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=2]\"","status":"SUCCESS"} 
+
+2026-06-30 16:34:57.551 [tomcat-handler-1] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:34:57.553 [tomcat-handler-1] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:34:57.554 [tomcat-handler-1] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:34:57.551324500","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:25.649 [tomcat-handler-3] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:25.650 [tomcat-handler-3] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:25.650 [tomcat-handler-3] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:25.648499300","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.315 [tomcat-handler-4] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.315 [tomcat-handler-4] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.315 [tomcat-handler-4] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.315767800","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.516 [tomcat-handler-5] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.517 [tomcat-handler-5] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.517 [tomcat-handler-5] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.516501200","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.725 [tomcat-handler-6] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.726 [tomcat-handler-6] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.726 [tomcat-handler-6] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.725635","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.925 [tomcat-handler-7] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.925 [tomcat-handler-7] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.926 [tomcat-handler-7] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.925618400","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:29.107 [tomcat-handler-8] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:29.107 [tomcat-handler-8] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:29.107 [tomcat-handler-8] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:29.106001200","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:29.282 [tomcat-handler-9] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:29.282 [tomcat-handler-9] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:29.282 [tomcat-handler-9] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:29.282375100","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:29.470 [tomcat-handler-10] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:29.471 [tomcat-handler-10] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:29.471 [tomcat-handler-10] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:29.470311500","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:39:22.416 [tomcat-handler-11] INFO  api-log - 【接口请求】GET - /oneway/send - 请求参数：{"msg":"23423423"}
+2026-06-30 16:39:22.417 [tomcat-handler-11] INFO  api-log - 【接口响应】GET - /oneway/send - 耗时：1ms - 响应结果："单向发送消息完成"
+2026-06-30 16:39:22.418 [tomcat-handler-11] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendOneWayMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"23423423\"}","requestTime":"2026-06-30 16:39:22.416525300","requestUrl":"/oneway/send","responseResult":"\"单向发送消息完成\"","status":"SUCCESS"} 
+
+2026-06-30 16:39:31.954 [tomcat-handler-12] INFO  api-log - 【接口请求】GET - /oneway/send - 请求参数：{"msg":"23423423"}
+2026-06-30 16:39:31.955 [tomcat-handler-12] INFO  api-log - 【接口响应】GET - /oneway/send - 耗时：0ms - 响应结果："单向发送消息完成"
+2026-06-30 16:39:31.955 [tomcat-handler-12] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendOneWayMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"23423423\"}","requestTime":"2026-06-30 16:39:31.954756500","requestUrl":"/oneway/send","responseResult":"\"单向发送消息完成\"","status":"SUCCESS"} 
+

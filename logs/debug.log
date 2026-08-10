@@ -1,0 +1,12 @@
+2026-06-30 14:14:30.769 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:14:32.279 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:51:37.373 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:51:38.629 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:56:18.584 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:56:19.847 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:57:25.422 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:57:26.682 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:58:46.250 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:58:47.515 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 16:34:17.974 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 16:34:19.228 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use

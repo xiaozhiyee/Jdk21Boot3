@@ -1,0 +1,649 @@
+2026-06-30 14:14:30.764 [main] INFO  com.jdk21.Jdk21BootApplication - Starting Jdk21BootApplication using Java 21.0.2 with PID 35196 (D:\A1111111\ideaProject\Jdk21Boot3\target\classes started by admin in D:\A1111111\ideaProject\Jdk21Boot3)
+2026-06-30 14:14:30.769 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:14:30.771 [main] INFO  com.jdk21.Jdk21BootApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-30 14:14:31.424 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:14:31.427 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:14:31.443 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:14:31.493 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.jdk21]' package. Please check your configuration.
+2026-06-30 14:14:31.864 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.datasource.dynamic-com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:31.869 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:31.873 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dsProcessor' of type [com.baomidou.dynamic.datasource.processor.jakarta.DsJakartaHeaderProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:31.876 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:31.877 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:31.914 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:31.918 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:31.921 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:14:32.117 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:14:32.125 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:14:32.125 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:14:32.167 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:14:32.167 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1373 ms
+2026-06-30 14:14:32.279 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:14:32.907 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:14:32.907 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:14:32.918 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:14:32.963 [main] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ连接工厂: host=212.129.223.160, port=5672
+2026-06-30 14:14:34.318 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:14:34.334 [main] ERROR com.alibaba.druid.pool.DruidDataSource - testWhileIdle is true, validationQuery not set
+2026-06-30 14:14:34.336 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:14:35.107 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:14:35.151 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final void org.springframework.amqp.rabbit.connection.CachingConnectionFactory.destroy()] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:14:35.151 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final org.springframework.amqp.rabbit.connection.Connection org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection() throws org.springframework.amqp.AmqpException] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:14:35.168 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:14:35.175 [main] INFO  com.jdk21.Jdk21BootApplication - Started Jdk21BootApplication in 4.745 seconds (process running for 5.217)
+2026-06-30 14:14:35.669 [RMI TCP Connection(3)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:14:35.669 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:14:35.674 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:14:35.678 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 9 ms
+2026-06-30 14:14:35.789 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#2df24f19:0/SimpleConnection@270c3ed [delegate=amqp://admin@212.129.223.160:5672/, localPort=58153]
+2026-06-30 14:14:35.794 [RMI TCP Connection(1)-192.168.0.30] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ队列: SERVER.DOWN.3481
+2026-06-30 14:14:53.947 [tomcat-handler-24] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 119 ms
+2026-06-30 14:15:06.271 [tomcat-handler-25] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:15:06.346 [tomcat-handler-25] ERROR org.apache.rocketmq.spring.core.RocketMQTemplate - syncSend failed. destination:demo-topic:demo-tag1, message:GenericMessage [payload=哈哈哈哈哈, headers={KEYS=sync-key-1782800106274, id=ba275074-d74b-933c-9907-99a059eac32d, timestamp=1782800106274}], detail exception info: 
+org.apache.rocketmq.client.exception.MQClientException: Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]
+See https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:823)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.send(DefaultMQProducerImpl.java:1527)
+	at org.apache.rocketmq.client.producer.DefaultMQProducer.send(DefaultMQProducer.java:456)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:687)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:487)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:475)
+	at com.jdk21.config.rocketmq.RocketMQProducerService.sendSyncMessage(RocketMQProducerService.java:34)
+	at com.jdk21.request.handleRequest.sendSyncMessage(handleRequest.java:113)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
+	at com.jdk21.config.aop.LogAspect.aroundApiLog(LogAspect.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:637)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:627)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:71)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:173)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.jdk21.request.handleRequest$$SpringCGLIB$$0.sendSyncMessage(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.github.xiaoymin.knife4j.extend.filter.basic.JakartaServletSecurityBasicAuthFilter.doFilter(JakartaServletSecurityBasicAuthFilter.java:55)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.jdk21.filter.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:50)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:309)
+Caused by: org.apache.rocketmq.client.exception.MQBrokerException: CODE: 1  DESC: org.apache.rocketmq.acl.common.AclException: No accessKey is configured, org.apache.rocketmq.acl.plain.PlainPermissionManager.validate(PlainPermissionManager.java:602) BROKER: 212.129.223.160:10911
+For more information, please visit the url, https://rocketmq.apache.org/docs/bestPractice/06FAQ
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.processSendResponse(MQClientAPIImpl.java:774)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessageSync(MQClientAPIImpl.java:610)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessage(MQClientAPIImpl.java:592)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessage(MQClientAPIImpl.java:536)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendKernelImpl(DefaultMQProducerImpl.java:1016)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:740)
+	... 83 common frames omitted
+2026-06-30 14:15:06.352 [tomcat-handler-25] ERROR api-log - 【接口异常】GET - /sync/send - 异常信息：Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]
+See https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.
+org.springframework.messaging.MessagingException: Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]
+See https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:695)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:487)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:475)
+	at com.jdk21.config.rocketmq.RocketMQProducerService.sendSyncMessage(RocketMQProducerService.java:34)
+	at com.jdk21.request.handleRequest.sendSyncMessage(handleRequest.java:113)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
+	at com.jdk21.config.aop.LogAspect.aroundApiLog(LogAspect.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:637)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:627)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:71)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:173)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.jdk21.request.handleRequest$$SpringCGLIB$$0.sendSyncMessage(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.github.xiaoymin.knife4j.extend.filter.basic.JakartaServletSecurityBasicAuthFilter.doFilter(JakartaServletSecurityBasicAuthFilter.java:55)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.jdk21.filter.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:50)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:309)
+Caused by: org.apache.rocketmq.client.exception.MQClientException: Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]
+See https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:823)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.send(DefaultMQProducerImpl.java:1527)
+	at org.apache.rocketmq.client.producer.DefaultMQProducer.send(DefaultMQProducer.java:456)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:687)
+	... 80 common frames omitted
+Caused by: org.apache.rocketmq.client.exception.MQBrokerException: CODE: 1  DESC: org.apache.rocketmq.acl.common.AclException: No accessKey is configured, org.apache.rocketmq.acl.plain.PlainPermissionManager.validate(PlainPermissionManager.java:602) BROKER: 212.129.223.160:10911
+For more information, please visit the url, https://rocketmq.apache.org/docs/bestPractice/06FAQ
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.processSendResponse(MQClientAPIImpl.java:774)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessageSync(MQClientAPIImpl.java:610)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessage(MQClientAPIImpl.java:592)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessage(MQClientAPIImpl.java:536)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendKernelImpl(DefaultMQProducerImpl.java:1016)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:740)
+	... 83 common frames omitted
+2026-06-30 14:15:06.374 [tomcat-handler-25] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"exceptionMsg":"Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]\nSee https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.","methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:15:06.152569600","requestUrl":"/sync/send","status":"FAIL"} 
+
+2026-06-30 14:15:06.375 [tomcat-handler-25] ERROR com.jdk21.comment.exception.GlobalException - Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]
+See https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.
+org.springframework.messaging.MessagingException: Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]
+See https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:695)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:487)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:475)
+	at com.jdk21.config.rocketmq.RocketMQProducerService.sendSyncMessage(RocketMQProducerService.java:34)
+	at com.jdk21.request.handleRequest.sendSyncMessage(handleRequest.java:113)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
+	at com.jdk21.config.aop.LogAspect.aroundApiLog(LogAspect.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:637)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:627)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:71)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:173)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.jdk21.request.handleRequest$$SpringCGLIB$$0.sendSyncMessage(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.github.xiaoymin.knife4j.extend.filter.basic.JakartaServletSecurityBasicAuthFilter.doFilter(JakartaServletSecurityBasicAuthFilter.java:55)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.jdk21.filter.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:50)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:309)
+Caused by: org.apache.rocketmq.client.exception.MQClientException: Send [3] times, still failed, cost [70]ms, Topic: demo-topic, BrokersSent: [broker-a, broker-a, broker-a]
+See https://rocketmq.apache.org/docs/bestPractice/06FAQ for further details.
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:823)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.send(DefaultMQProducerImpl.java:1527)
+	at org.apache.rocketmq.client.producer.DefaultMQProducer.send(DefaultMQProducer.java:456)
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.syncSend(RocketMQTemplate.java:687)
+	... 80 common frames omitted
+Caused by: org.apache.rocketmq.client.exception.MQBrokerException: CODE: 1  DESC: org.apache.rocketmq.acl.common.AclException: No accessKey is configured, org.apache.rocketmq.acl.plain.PlainPermissionManager.validate(PlainPermissionManager.java:602) BROKER: 212.129.223.160:10911
+For more information, please visit the url, https://rocketmq.apache.org/docs/bestPractice/06FAQ
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.processSendResponse(MQClientAPIImpl.java:774)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessageSync(MQClientAPIImpl.java:610)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessage(MQClientAPIImpl.java:592)
+	at org.apache.rocketmq.client.impl.MQClientAPIImpl.sendMessage(MQClientAPIImpl.java:536)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendKernelImpl(DefaultMQProducerImpl.java:1016)
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:740)
+	... 83 common frames omitted
+2026-06-30 14:51:35.569 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:51:35.569 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:51:35.569 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:51:35.570 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:51:35.601 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:51:37.372 [main] INFO  com.jdk21.Jdk21BootApplication - Starting Jdk21BootApplication using Java 21.0.2 with PID 22496 (D:\A1111111\ideaProject\Jdk21Boot3\target\classes started by admin in D:\A1111111\ideaProject\Jdk21Boot3)
+2026-06-30 14:51:37.373 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:51:37.373 [main] INFO  com.jdk21.Jdk21BootApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-30 14:51:37.924 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:51:37.925 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:51:37.937 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:51:37.977 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.jdk21]' package. Please check your configuration.
+2026-06-30 14:51:38.267 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.datasource.dynamic-com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.271 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.275 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dsProcessor' of type [com.baomidou.dynamic.datasource.processor.jakarta.DsJakartaHeaderProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.278 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.280 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.313 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.316 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.319 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:51:38.478 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:51:38.489 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:51:38.489 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:51:38.529 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:51:38.529 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1138 ms
+2026-06-30 14:51:38.629 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:51:39.177 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:51:39.177 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:51:39.187 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:51:39.227 [main] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ连接工厂: host=212.129.223.160, port=5672
+2026-06-30 14:51:40.140 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:51:40.151 [main] ERROR com.alibaba.druid.pool.DruidDataSource - testWhileIdle is true, validationQuery not set
+2026-06-30 14:51:40.152 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:51:40.865 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:51:40.906 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final void org.springframework.amqp.rabbit.connection.CachingConnectionFactory.destroy()] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:51:40.907 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final org.springframework.amqp.rabbit.connection.Connection org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection() throws org.springframework.amqp.AmqpException] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:51:40.924 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:51:40.931 [main] INFO  com.jdk21.Jdk21BootApplication - Started Jdk21BootApplication in 3.849 seconds (process running for 4.233)
+2026-06-30 14:51:41.397 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:51:41.397 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:51:41.398 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:51:41.398 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:51:41.477 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#578781f7:0/SimpleConnection@523cfc51 [delegate=amqp://admin@212.129.223.160:5672/, localPort=61789]
+2026-06-30 14:51:41.480 [RMI TCP Connection(3)-192.168.0.30] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ队列: SERVER.DOWN.3481
+2026-06-30 14:52:05.538 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:52:05.597 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：59ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988928340000, offsetMsgId=D481DFA000002A9F00000000000015E2, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=3]"
+2026-06-30 14:52:05.609 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":59,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:52:05.477983200","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988928340000, offsetMsgId=D481DFA000002A9F00000000000015E2, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=3]\"","status":"SUCCESS"} 
+
+2026-06-30 14:55:41.474 [tomcat-handler-2] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:55:41.490 [tomcat-handler-2] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：15ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988C73A30001, offsetMsgId=D481DFA000002A9F0000000000001770, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=3], queueOffset=6]"
+2026-06-30 14:55:41.491 [tomcat-handler-2] INFO  api-log - 【接口日志全量】{"elapsedTime":15,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:55:41.474230500","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD57E036BAF30C988C73A30001, offsetMsgId=D481DFA000002A9F0000000000001770, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=3], queueOffset=6]\"","status":"SUCCESS"} 
+
+2026-06-30 14:56:15.287 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:56:15.287 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:56:15.287 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:56:15.290 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:56:15.325 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:56:18.584 [main] INFO  com.jdk21.Jdk21BootApplication - Starting Jdk21BootApplication using Java 21.0.2 with PID 50652 (D:\A1111111\ideaProject\Jdk21Boot3\target\classes started by admin in D:\A1111111\ideaProject\Jdk21Boot3)
+2026-06-30 14:56:18.584 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:56:18.585 [main] INFO  com.jdk21.Jdk21BootApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-30 14:56:19.134 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:56:19.136 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:56:19.149 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:56:19.193 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.jdk21]' package. Please check your configuration.
+2026-06-30 14:56:19.495 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.datasource.dynamic-com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.499 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.503 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dsProcessor' of type [com.baomidou.dynamic.datasource.processor.jakarta.DsJakartaHeaderProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.506 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.507 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.540 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.544 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.548 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:56:19.704 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:56:19.711 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:56:19.711 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:56:19.745 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:56:19.746 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1142 ms
+2026-06-30 14:56:19.847 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:56:20.341 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag-*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:56:20.342 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:56:20.352 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:56:20.394 [main] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ连接工厂: host=212.129.223.160, port=5672
+2026-06-30 14:56:21.354 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:56:21.366 [main] ERROR com.alibaba.druid.pool.DruidDataSource - testWhileIdle is true, validationQuery not set
+2026-06-30 14:56:21.367 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:56:22.101 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:56:22.142 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final void org.springframework.amqp.rabbit.connection.CachingConnectionFactory.destroy()] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:56:22.142 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final org.springframework.amqp.rabbit.connection.Connection org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection() throws org.springframework.amqp.AmqpException] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:56:22.159 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:56:22.166 [main] INFO  com.jdk21.Jdk21BootApplication - Started Jdk21BootApplication in 3.87 seconds (process running for 4.246)
+2026-06-30 14:56:22.645 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:56:22.645 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:56:22.646 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:56:22.647 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:56:22.742 [RMI TCP Connection(1)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#68a7f77a:0/SimpleConnection@1065efee [delegate=amqp://admin@212.129.223.160:5672/, localPort=62412]
+2026-06-30 14:56:22.745 [RMI TCP Connection(1)-192.168.0.30] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ队列: SERVER.DOWN.3481
+2026-06-30 14:56:31.488 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:56:31.540 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：52ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDC5DC36BAF30C988D37170000, offsetMsgId=D481DFA000002A9F00000000000018FE, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=1]"
+2026-06-30 14:56:31.551 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":52,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:56:31.427081700","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDC5DC36BAF30C988D37170000, offsetMsgId=D481DFA000002A9F00000000000018FE, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=1]\"","status":"SUCCESS"} 
+
+2026-06-30 14:57:22.516 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:57:22.516 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:57:22.517 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:57:22.519 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:57:22.552 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag-*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:57:25.421 [main] INFO  com.jdk21.Jdk21BootApplication - Starting Jdk21BootApplication using Java 21.0.2 with PID 13024 (D:\A1111111\ideaProject\Jdk21Boot3\target\classes started by admin in D:\A1111111\ideaProject\Jdk21Boot3)
+2026-06-30 14:57:25.422 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:57:25.422 [main] INFO  com.jdk21.Jdk21BootApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-30 14:57:25.973 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:57:25.974 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:57:25.986 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:57:26.028 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.jdk21]' package. Please check your configuration.
+2026-06-30 14:57:26.322 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.datasource.dynamic-com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.326 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.329 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dsProcessor' of type [com.baomidou.dynamic.datasource.processor.jakarta.DsJakartaHeaderProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.333 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.334 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.368 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.372 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.375 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:57:26.540 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:57:26.547 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:57:26.547 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:57:26.583 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:57:26.584 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1142 ms
+2026-06-30 14:57:26.682 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:57:27.183 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag1', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:57:27.184 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:57:27.194 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:57:27.236 [main] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ连接工厂: host=212.129.223.160, port=5672
+2026-06-30 14:57:28.209 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:57:28.220 [main] ERROR com.alibaba.druid.pool.DruidDataSource - testWhileIdle is true, validationQuery not set
+2026-06-30 14:57:28.221 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:57:28.944 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:57:28.982 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final void org.springframework.amqp.rabbit.connection.CachingConnectionFactory.destroy()] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:57:28.982 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final org.springframework.amqp.rabbit.connection.Connection org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection() throws org.springframework.amqp.AmqpException] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:57:29.003 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:57:29.010 [main] INFO  com.jdk21.Jdk21BootApplication - Started Jdk21BootApplication in 3.885 seconds (process running for 4.265)
+2026-06-30 14:57:29.435 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:57:29.435 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:57:29.436 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:57:29.438 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:57:29.513 [RMI TCP Connection(3)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#4960b819:0/SimpleConnection@5a8a183c [delegate=amqp://admin@212.129.223.160:5672/, localPort=62537]
+2026-06-30 14:57:29.516 [RMI TCP Connection(3)-192.168.0.30] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ队列: SERVER.DOWN.3481
+2026-06-30 14:58:04.233 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 14:58:04.331 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：97ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD32E036BAF30C988EA16E0000, offsetMsgId=D481DFA000002A9F0000000000001A8D, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=4]"
+2026-06-30 14:58:04.336 [ConsumeMessageThread_demo-consumer-group_1] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：哈哈哈哈哈
+2026-06-30 14:58:04.343 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":97,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 14:58:04.167629200","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD32E036BAF30C988EA16E0000, offsetMsgId=D481DFA000002A9F0000000000001A8D, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=4]\"","status":"SUCCESS"} 
+
+2026-06-30 14:58:43.425 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 14:58:43.425 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 14:58:43.425 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 14:58:43.427 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 14:58:43.463 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag1', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:58:46.249 [main] INFO  com.jdk21.Jdk21BootApplication - Starting Jdk21BootApplication using Java 21.0.2 with PID 52244 (D:\A1111111\ideaProject\Jdk21Boot3\target\classes started by admin in D:\A1111111\ideaProject\Jdk21Boot3)
+2026-06-30 14:58:46.250 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 14:58:46.250 [main] INFO  com.jdk21.Jdk21BootApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-30 14:58:46.791 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 14:58:46.793 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 14:58:46.805 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 14:58:46.848 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.jdk21]' package. Please check your configuration.
+2026-06-30 14:58:47.147 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.datasource.dynamic-com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.152 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.156 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dsProcessor' of type [com.baomidou.dynamic.datasource.processor.jakarta.DsJakartaHeaderProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.159 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.161 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.196 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.200 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.203 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 14:58:47.365 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 14:58:47.372 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 14:58:47.372 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 14:58:47.413 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 14:58:47.413 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1143 ms
+2026-06-30 14:58:47.515 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 14:58:48.034 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 14:58:48.035 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 14:58:48.045 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 14:58:48.086 [main] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ连接工厂: host=212.129.223.160, port=5672
+2026-06-30 14:58:49.094 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 14:58:49.106 [main] ERROR com.alibaba.druid.pool.DruidDataSource - testWhileIdle is true, validationQuery not set
+2026-06-30 14:58:49.106 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 14:58:49.823 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 14:58:49.865 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final void org.springframework.amqp.rabbit.connection.CachingConnectionFactory.destroy()] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:58:49.865 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final org.springframework.amqp.rabbit.connection.Connection org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection() throws org.springframework.amqp.AmqpException] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 14:58:49.882 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 14:58:49.889 [main] INFO  com.jdk21.Jdk21BootApplication - Started Jdk21BootApplication in 3.929 seconds (process running for 4.299)
+2026-06-30 14:58:50.279 [RMI TCP Connection(4)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 14:58:50.279 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 14:58:50.280 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 14:58:50.280 [RMI TCP Connection(4)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 14:58:50.337 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#2480acc3:0/SimpleConnection@1c02a640 [delegate=amqp://admin@212.129.223.160:5672/, localPort=62655]
+2026-06-30 14:58:50.340 [RMI TCP Connection(2)-192.168.0.30] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ队列: SERVER.DOWN.3481
+2026-06-30 16:30:05.230 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 16:30:05.282 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：50ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDCC1436BAF30C98E2DFC30000, offsetMsgId=D481DFA000002A9F0000000000001C1B, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=5]"
+2026-06-30 16:30:05.300 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":50,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 16:30:05.133316900","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CDCC1436BAF30C98E2DFC30000, offsetMsgId=D481DFA000002A9F0000000000001C1B, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=5]\"","status":"SUCCESS"} 
+
+2026-06-30 16:34:15.009 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-06-30 16:34:15.010 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-06-30 16:34:15.010 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-06-30 16:34:15.010 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-06-30 16:34:15.040 [SpringApplicationShutdownHook] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - container destroyed, DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 16:34:17.973 [main] INFO  com.jdk21.Jdk21BootApplication - Starting Jdk21BootApplication using Java 21.0.2 with PID 33528 (D:\A1111111\ideaProject\Jdk21Boot3\target\classes started by admin in D:\A1111111\ideaProject\Jdk21Boot3)
+2026-06-30 16:34:17.974 [main] DEBUG com.jdk21.Jdk21BootApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-30 16:34:17.975 [main] INFO  com.jdk21.Jdk21BootApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-30 16:34:18.525 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-30 16:34:18.526 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-30 16:34:18.539 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-06-30 16:34:18.579 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.jdk21]' package. Please check your configuration.
+2026-06-30 16:34:18.884 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.datasource.dynamic-com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:18.887 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration' of type [com.baomidou.dynamic.datasource.spring.boot.autoconfigure.DynamicDataSourceAutoConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:18.892 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dsProcessor' of type [com.baomidou.dynamic.datasource.processor.jakarta.DsJakartaHeaderProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:18.895 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:18.896 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:18.928 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:18.932 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:18.935 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [org.apache.rocketmq.spring.annotation.RocketMQMessageListenerBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-30 16:34:19.078 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-06-30 16:34:19.085 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-30 16:34:19.085 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-30 16:34:19.127 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-30 16:34:19.127 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1132 ms
+2026-06-30 16:34:19.228 [main] DEBUG com.jdk21.filter.AuthenticationFilter - Filter 'authenticationFilter' configured for use
+2026-06-30 16:34:19.700 [main] INFO  o.a.r.s.support.DefaultRocketMQListenerContainer - running container: DefaultRocketMQListenerContainer{consumerGroup='demo-consumer-group', namespace='', nameServer='212.129.223.160:9876', topic='demo-topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='demo-tag1||demo-tag2', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-06-30 16:34:19.701 [main] INFO  o.a.r.s.s.RocketMQMessageListenerContainerRegistrar - Register the listener to container, listenerBeanName:rocketMQConsumerService, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-06-30 16:34:19.710 [main] INFO  o.a.r.s.autoconfigure.RocketMQAutoConfiguration - a producer (analysis_producer) init on namesrv 212.129.223.160:9876
+2026-06-30 16:34:19.750 [main] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ连接工厂: host=212.129.223.160, port=5672
+2026-06-30 16:34:20.683 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1,mysql} inited
+2026-06-30 16:34:20.695 [main] ERROR com.alibaba.druid.pool.DruidDataSource - testWhileIdle is true, validationQuery not set
+2026-06-30 16:34:20.695 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2,clickHouse} inited
+2026-06-30 16:34:21.403 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-06-30 16:34:21.446 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final void org.springframework.amqp.rabbit.connection.CachingConnectionFactory.destroy()] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 16:34:21.446 [main] WARN  org.springframework.aop.framework.CglibAopProxy - Unable to proxy interface-implementing method [public final org.springframework.amqp.rabbit.connection.Connection org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection() throws org.springframework.amqp.AmqpException] because it is marked as final, consider using interface-based JDK proxies instead.
+2026-06-30 16:34:21.462 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-06-30 16:34:21.469 [main] INFO  com.jdk21.Jdk21BootApplication - Started Jdk21BootApplication in 3.793 seconds (process running for 4.18)
+2026-06-30 16:34:21.996 [RMI TCP Connection(3)-192.168.0.30] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30 16:34:21.997 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-30 16:34:21.998 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Attempting to connect to: 212.129.223.160:5672
+2026-06-30 16:34:21.998 [RMI TCP Connection(3)-192.168.0.30] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-30 16:34:22.069 [RMI TCP Connection(2)-192.168.0.30] INFO  o.s.a.rabbit.connection.CachingConnectionFactory - Created new connection: getConnectionFactory#247415be:0/SimpleConnection@63ac25de [delegate=amqp://admin@212.129.223.160:5672/, localPort=56718]
+2026-06-30 16:34:22.072 [RMI TCP Connection(2)-192.168.0.30] INFO  com.jdk21.config.rabbitmq.RabbitMqConfig - 创建RabbitMQ队列: SERVER.DOWN.3481
+2026-06-30 16:34:32.252 [tomcat-handler-0] INFO  api-log - 【接口请求】GET - /sync/send - 请求参数：{"msg":"哈哈哈哈哈"}
+2026-06-30 16:34:32.289 [tomcat-handler-0] INFO  api-log - 【接口响应】GET - /sync/send - 耗时：36ms - 响应结果："同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98E6F2CC0000, offsetMsgId=D481DFA000002A9F0000000000001DA9, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=2]"
+2026-06-30 16:34:32.291 [ConsumeMessageThread_demo-consumer-group_1] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：哈哈哈哈哈
+2026-06-30 16:34:32.301 [tomcat-handler-0] INFO  api-log - 【接口日志全量】{"elapsedTime":36,"methodName":"com.jdk21.request.handleRequest.sendSyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"哈哈哈哈哈\"}","requestTime":"2026-06-30 16:34:32.187237900","requestUrl":"/sync/send","responseResult":"\"同步发送消息成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98E6F2CC0000, offsetMsgId=D481DFA000002A9F0000000000001DA9, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=2]\"","status":"SUCCESS"} 
+
+2026-06-30 16:34:57.551 [tomcat-handler-1] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:34:57.553 [tomcat-handler-1] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:34:57.554 [tomcat-handler-1] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:34:57.551324500","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:34:57.569 [NettyClientPublicExecutor_6] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98E755920001, offsetMsgId=D481DFA000002A9F0000000000001F37, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=3], queueOffset=7]
+2026-06-30 16:34:57.570 [ConsumeMessageThread_demo-consumer-group_2] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:25.649 [tomcat-handler-3] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:25.650 [tomcat-handler-3] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:25.650 [tomcat-handler-3] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:25.648499300","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:25.659 [NettyClientPublicExecutor_21] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA82720002, offsetMsgId=D481DFA000002A9F00000000000020CA, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=3]
+2026-06-30 16:38:25.661 [ConsumeMessageThread_demo-consumer-group_3] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:28.315 [tomcat-handler-4] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.315 [tomcat-handler-4] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.315 [tomcat-handler-4] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.315767800","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.327 [NettyClientPublicExecutor_22] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA8CDB0003, offsetMsgId=D481DFA000002A9F000000000000225D, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=1], queueOffset=4]
+2026-06-30 16:38:28.328 [ConsumeMessageThread_demo-consumer-group_4] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:28.516 [tomcat-handler-5] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.517 [tomcat-handler-5] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.517 [tomcat-handler-5] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.516501200","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.526 [NettyClientPublicExecutor_23] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA8DA50004, offsetMsgId=D481DFA000002A9F00000000000023F0, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=1], queueOffset=5]
+2026-06-30 16:38:28.527 [ConsumeMessageThread_demo-consumer-group_5] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:28.725 [tomcat-handler-6] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.726 [tomcat-handler-6] INFO  api-log - 【接口响应】GET - /async/send - 耗时：1ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.726 [tomcat-handler-6] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.725635","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.737 [NettyClientPublicExecutor_24] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA8E760005, offsetMsgId=D481DFA000002A9F0000000000002583, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=1], queueOffset=6]
+2026-06-30 16:38:28.737 [ConsumeMessageThread_demo-consumer-group_6] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:28.925 [tomcat-handler-7] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:28.925 [tomcat-handler-7] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:28.926 [tomcat-handler-7] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:28.925618400","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:28.935 [NettyClientPublicExecutor_25] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA8F3E0006, offsetMsgId=D481DFA000002A9F0000000000002716, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=3], queueOffset=8]
+2026-06-30 16:38:28.936 [ConsumeMessageThread_demo-consumer-group_7] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:29.107 [tomcat-handler-8] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:29.107 [tomcat-handler-8] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:29.107 [tomcat-handler-8] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:29.106001200","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:29.117 [NettyClientPublicExecutor_26] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA8FF30007, offsetMsgId=D481DFA000002A9F00000000000028A9, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=2], queueOffset=6]
+2026-06-30 16:38:29.117 [ConsumeMessageThread_demo-consumer-group_8] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:29.282 [tomcat-handler-9] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:29.282 [tomcat-handler-9] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:29.282 [tomcat-handler-9] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:29.282375100","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:29.292 [ConsumeMessageThread_demo-consumer-group_9] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:38:29.292 [NettyClientPublicExecutor_27] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA90A20008, offsetMsgId=D481DFA000002A9F0000000000002A3C, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=0], queueOffset=4]
+2026-06-30 16:38:29.470 [tomcat-handler-10] INFO  api-log - 【接口请求】GET - /async/send - 请求参数：{"msg":"6534543534534534534"}
+2026-06-30 16:38:29.471 [tomcat-handler-10] INFO  api-log - 【接口响应】GET - /async/send - 耗时：0ms - 响应结果："异步发送消息请求已提交"
+2026-06-30 16:38:29.471 [tomcat-handler-10] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendAsyncMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"6534543534534534534\"}","requestTime":"2026-06-30 16:38:29.470311500","requestUrl":"/async/send","responseResult":"\"异步发送消息请求已提交\"","status":"SUCCESS"} 
+
+2026-06-30 16:38:29.481 [NettyClientPublicExecutor_28] INFO  com.jdk21.config.rocketmq.RocketMQProducerService - 发送成功：SendResult [sendStatus=SEND_OK, msgId=240E03900A9CE010CCBF4128EB2621CD82F836BAF30C98EA915F0009, offsetMsgId=D481DFA000002A9F0000000000002BCF, messageQueue=MessageQueue [topic=demo-topic, brokerName=broker-a, queueId=3], queueOffset=9]
+2026-06-30 16:38:29.481 [ConsumeMessageThread_demo-consumer-group_10] INFO  com.jdk21.config.rocketmq.RocketMQConsumerService - 接收到消息：6534543534534534534
+2026-06-30 16:39:22.416 [tomcat-handler-11] INFO  api-log - 【接口请求】GET - /oneway/send - 请求参数：{"msg":"23423423"}
+2026-06-30 16:39:22.417 [tomcat-handler-11] INFO  api-log - 【接口响应】GET - /oneway/send - 耗时：1ms - 响应结果："单向发送消息完成"
+2026-06-30 16:39:22.418 [tomcat-handler-11] INFO  api-log - 【接口日志全量】{"elapsedTime":1,"methodName":"com.jdk21.request.handleRequest.sendOneWayMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"23423423\"}","requestTime":"2026-06-30 16:39:22.416525300","requestUrl":"/oneway/send","responseResult":"\"单向发送消息完成\"","status":"SUCCESS"} 
+
+2026-06-30 16:39:31.954 [tomcat-handler-12] INFO  api-log - 【接口请求】GET - /oneway/send - 请求参数：{"msg":"23423423"}
+2026-06-30 16:39:31.955 [tomcat-handler-12] INFO  api-log - 【接口响应】GET - /oneway/send - 耗时：0ms - 响应结果："单向发送消息完成"
+2026-06-30 16:39:31.955 [tomcat-handler-12] INFO  api-log - 【接口日志全量】{"elapsedTime":0,"methodName":"com.jdk21.request.handleRequest.sendOneWayMessage","requestIp":"0:0:0:0:0:0:0:1","requestMethod":"GET","requestParams":"{\"msg\":\"23423423\"}","requestTime":"2026-06-30 16:39:31.954756500","requestUrl":"/oneway/send","responseResult":"\"单向发送消息完成\"","status":"SUCCESS"} 
+

@@ -1,0 +1,177 @@
+spring:
+  threads:
+    virtual:
+      enabled: true  # 启用虚拟线程,用于spring框架异步任务
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 200MB
+  application:
+    name: Jdk21boot3
+  datasource:
+    dynamic:
+      primary: mysql # 指定默认数据源（未加@DS的方法默认使用）
+      strict: false  # 关闭严格模式，未匹配到数据源时使用默认数据源
+      datasource:
+        # MySQL 数据源（Druid连接池）
+        mysql:
+          url: jdbc:mysql://212.129.223.160:3306/pzy?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8&autoReconnect=true
+          username: admin
+          password: 123456
+          driver-class-name: com.mysql.cj.jdbc.Driver
+          type: com.alibaba.druid.pool.DruidDataSource
+          druid:
+            # 初始连接数
+            initial-size: 5
+            # 最小连接池数量
+            min-idle: 10
+            # 最大连接池数量
+            max-active: 20
+            # 配置获取连接等待超时的时间
+            max-wait: 60000
+            # 配置间隔多久才进行一次检测，检测需要关闭的空闲连接，单位是毫秒
+            time-between-eviction-runs-millis: 60000
+            # 配置一个连接在池中最小生存的时间，单位是毫秒
+            min-evictable-idle-time-millis: 300000
+            # 配置一个连接在池中最大生存的时间，单位是毫秒
+            max-evictable-idle-time-millis: 900000
+            test-while-idle: true
+            # 配置检测连接是否有效
+            validation-query: SELECT 1
+            test-on-borrow: false
+            test-on-return: false
+            # 注意这个值和druid原生不一致，默认启动了stat
+            filters: stat,wall,log4j2
+        # ClickHouse 数据源（HikariCP连接池）
+        clickHouse:
+          driver-class-name: com.clickhouse.jdbc.ClickHouseDriver
+          url: jdbc:clickhouse://127.0.0.1:8123/analysis_db
+          username: default
+          password: '1111'
+          # HikariCP 专属配置（可选，优化ClickHouse连接）
+          hikari:
+            maximum-pool-size: 10
+            minimum-idle: 2
+            connection-timeout: 5000
+            idle-timeout: 300000
+
+  data:
+    redis:
+      # 地址
+      host: 212.129.223.160
+      # 端口
+      port: 6379
+      # 数据库索引
+      database: 0
+      # 密码，没有则不填写
+      password: 123456
+      # 连接超时时间
+      timeout: 10s
+      # 是否开启ssl
+      ssl:
+        enabled: false
+      # 配置心跳检测（防止空闲连接被关闭）
+      client-type: lettuce
+      lettuce:
+        pool:
+          #连接池最大连接数（使用负数表示没有限制）默认8
+          max-active: 100
+          #连接池最大阻塞等待时间(使用负值表示没有限制)默认-1
+          max-wait: 10S
+          #连接池最大空闲连接数（使用负值表示没有限制）默认8
+          max-idle: 30
+          #连接池最小空闲连接数（使用负值表示没有限制）默认0
+          min-idle: 1
+        shutdown-timeout: 100ms
+  #rabbitmq配置(测试配置)
+  rabbitmq:
+    host: 212.129.223.160
+    port: 5672
+    username: admin
+    password: admin
+    virtual-host: /
+    #手动ack消息,手动确认消息才算消费
+    listener:
+      simple:
+        acknowledge-mode: manual
+    connection-timeout: 5000   # 连接超时时间
+
+# RocketMQ 配置
+RocketMQ:
+    # 集群地址，配置多个用分号分隔
+    name-server: 212.129.223.160:9876
+    # 生产者配置
+    producer:
+      # 生产者组名，必须唯一
+      group: analysis_producer
+      # 发送消息的超时时间，默认 3000ms
+      send-message-timeout: 3000
+      # 同步发送失败重试次数
+      retry-times-when-send-failed: 2
+      # 异步发送重试
+      retry-times-when-send-async-failed: 2
+      access-key: pzy
+      secret-key: pzy@123456
+  # 消费者配置
+    consumer:
+      group: analysis_consumer
+      access-key: pzy
+      secret-key: pzy@123456
+
+
+server:
+  port: 9090
+  servlet:
+    context-path: /
+  tomcat:
+    uri-encoding: UTF-8
+
+# 日志配置（可选，方便排查问题）
+logging:
+  file:
+    name: logs/sys.log
+  level:
+    com.jdk21: debug
+    com.baomidou.dynamic: info
+
+
+# springdoc-openapi项目配置
+springdoc:
+#  swagger-ui:
+    #自定义swagger前端请求路径,输入http:localhost:8080/swagger-ui会自动重定向到swagger页面
+#    path: /doc.html
+#    tags-sorter: alpha
+#    operations-sorter: alpha
+  api-docs:
+    #swagger后端请求地址
+    path: /v3/api-docs
+    #是否开启文档功能
+    enabled: true
+  group-configs:
+    - group: 'demo1'
+      paths-to-match: '/**'   #配置需要匹配的路径
+      packages-to-scan: com.jdk21  #配置要扫描包的路径,一般配置到启动类所在的包名
+# knife4j的增强配置，不需要增强可以不配
+knife4j:
+  enable: true
+  setting:
+    language: zh-CN
+    #开启Swagger的Basic认证功能,默认是false,开启后访问文档页面时会弹出用户名和密码输入框
+  basic:
+    enable: true
+      # Basic认证用户名
+    username: user
+      # Basic认证密码
+    password: 123456
+
+
+#白名单
+white:
+  - /doc.html
+  - /swagger-ui.html
+  - /favicon.ico
+  - /webjars/**
+  - /swagger-resources
+  - /swagger-resources/**
+  - /v3/api-docs/**
+  - /swagger-ui/**
